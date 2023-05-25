@@ -1,0 +1,17 @@
+## Links to entity classes
+
+- [EmailContact]()
+- [EmployedIn]()
+- [Employee]()
+- [Intern]()
+- [Machine]()
+- [MachineMaintainedBy]()
+- [MachineOperatedBy]()
+- [ManufacturingPlant]()
+- [ModelDevelopedBy]()
+- [PhoneContact]()
+- [ProcessData]()
+- [Product]()
+- [ProductAnalysedBy]()
+- [ProductionLine]()
+- [ProductModel]()
